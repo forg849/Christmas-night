@@ -1,9 +1,9 @@
-Winter Night
+# Winter Night
 
 A Christmas tree made of text characters, written in Python with pygame and numpy.
 
 
-Lib's:
+## Lib's:
 
 pip install pygame numpy
 python winter_night.py
