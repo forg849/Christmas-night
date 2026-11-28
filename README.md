@@ -9,6 +9,7 @@ pip install pygame numpy
 python winter_night.py
 
 
+## Button
 
 Click to launch a firework, F toggles automatic fireworks, S saves a screenshot, Esc quits.
 
