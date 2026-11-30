@@ -13,4 +13,4 @@ python winter_night.py
 
 Click to launch a firework, F toggles automatic fireworks, S saves a screenshot, Esc quits.
 
-If it runs slowly, lower COLS and ROWS at the top of winter_night.py (for example 96 and 48). 
+If it runs slowly, lower COLS and ROWS at the top of winter_night.py (for example 96 and 48)
